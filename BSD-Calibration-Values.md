@@ -136,3 +136,31 @@ Phase calibration values being integrated helps massively; the error terms are m
 [![Reprojection error - SBA - Full from LH](http://img.youtube.com/vi/OE9rQCZ-eN8/0.jpg)](http://www.youtube.com/watch?v=OE9rQCZ-eN8 "Reprojection error - SBA - Full from LH")
 
 Using the LH calibration, most of the time when the object is stationary even the 10k magnified line disappears. Occasionally you can see a pattern that might indicate where there is error between our formulation and the hardware one. This gives roughly 15% better reprojection numbers.  
+
+## Remap view of calibration values
+
+A good way to think of calibration is that for every possible valid value, there is a mapping to another, nearby, value. We can actually draw this:
+
+<img src="https://user-images.githubusercontent.com/8194827/38179727-a989b01e-35e3-11e8-8aef-9bcc73d4fe3e.png" width="500"/>
+
+Obviously this image changes based on parameter values of the lighthouse.
+
+The wheel at the top left indicates the direction of a particular color hue. The relative intensities indicate how far away the source point is. Absolute black means no displacement; and an ideal lighthouse would just be a black screen. Note that this image doesn't have phase in it -- if it did, all you would see is the phase since it's so much more impactful than anything else.
+
+We can break this image down into it's equivalent parts.
+
+
+### Phase
+<img src="https://user-images.githubusercontent.com/8194827/38179734-b38cc52e-35e3-11e8-808a-1b9f4547e82a.png" 
+ width="500"/> 
+
+Since phase is a constant offset, its just a single constant color.
+
+### Tilt
+<img src="https://user-images.githubusercontent.com/8194827/38179735-b39ea83e-35e3-11e8-8fd0-30e5f904f6bb.png" width="500"/>
+
+### Curve
+<img src="https://user-images.githubusercontent.com/8194827/38179736-b3b4bc32-35e3-11e8-9d6f-860f511c700c.png" width="500"/>
+
+### Gib
+<img src="https://user-images.githubusercontent.com/8194827/38179737-b3c90714-35e3-11e8-9a29-00dd99d2c248.png" width="500"/>
