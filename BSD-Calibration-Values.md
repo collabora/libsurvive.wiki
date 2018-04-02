@@ -111,6 +111,10 @@ scale_gib = -1. / 10;
 
 The fact that these aren't all of magnitude one means there is some assumption about units that is wrong, or more likely, that one or more of our formulations isn't identical. From all the datasets, it seems likely that they are all positively correlated; and even so we have managed to reduce our error from the substantial uncalibrated error to the difference in one of the above functions with the actual valve formulation. In practice, at some point this error is arbitrary and insignificant when it is on the same order as noise. 
 
+### Caveat
+
+These parameters were tuned with data from 4 lighthouses. I suspect that it is possible that it overfit to that set of 4. If this calibration parameter set makes your system perform worse, please, please submit an issue and upload a playback file which starts with the HMD in the middle of your space, let it sit for 15 seconds and then slowly try to move it around the whole space -- the goal is for it to appear in the corners of the lighthouse at some point in the playback. It doesn't have to be terribly long. This would be a big help to tuning these systems.
+
 # Results and Visualization
 
 A good way to intuitively understand what reprojection error is, is to watch it. The number at the top is a running reprojection error in radians. The videos are sped up by about 50%.
