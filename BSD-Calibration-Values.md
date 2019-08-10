@@ -1,3 +1,5 @@
+**NOTE: The below information is outdated. The calibration model is a little different than presented here. See survive_reproject.c for code.**
+
 Much like with cameras, lighthouses in practice are non-ideal systems. Unlike standard cameras, there is no canonical 'fish eye' or 'pin hole' camera models you can reference. The purpose of this page is two fold: to describe the general way in which you can calibrate a lighthouse, and to also describe the explicit way you can use the BSD calibration data to get more precise angles from the lighthouse. 
 
 # Useful Background 
