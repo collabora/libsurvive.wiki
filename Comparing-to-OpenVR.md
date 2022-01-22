@@ -39,3 +39,7 @@ On windows, you don't need usbmon to run; just make sure to run the normal plugi
 ```
 
 **It is important to run this _before_ opening steamvr. Otherwise libsurvive doesn't see configuration data that is necessary for tracking.**
+
+## Submitting Data
+
+You can submit data either as a github issue or on discord. If for some reason you don't want to have it publicly available, let me know otherwise I'm interested in adding a bunch of these to unit tests to help the stability of libsurvive long term.
